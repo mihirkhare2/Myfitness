@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,sans-serif;background:#07111d;color:#fff;overflow-x:hidden}
+.aurora{position:fixed;inset:0;background:
+radial-gradient(circle at 15% 15%,rgba(34,197,94,.25),transparent 30%),
+radial-gradient(circle at 85% 20%,rgba(59,130,246,.25),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(168,85,247,.25),transparent 35%);
+filter:blur(40px);animation:float 12s infinite alternate;z-index:-1}
+@keyframes float{to{transform:scale(1.15) rotate(8deg)}}
+.intro{position:fixed;inset:0;background:#07111d;display:grid;place-items:center;z-index:5}
+.hidden{display:none}
+.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.08);border-radius:28px}
+.hero{padding:50px;text-align:center;width:min(90%,700px)}
+.badge{display:inline-block;padding:8px 16px;border-radius:999px;background:#22c55e;color:#07111d;font-weight:800}
+button{cursor:pointer;border:none;border-radius:999px;padding:16px 30px;font-weight:800;background:linear-gradient(90deg,#22c55e,#38bdf8)}
+header{display:flex;justify-content:space-between;padding:28px}
+.goal{padding:14px 22px;border-radius:20px;background:rgba(255,255,255,.08)}
+.heroGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;padding:0 28px}
+.card{padding:22px}.card h1{font-size:48px;margin:10px 0}
+.progress{height:10px;background:#233247;border-radius:30px}.progress span{display:block;height:100%;width:0;background:#22c55e;border-radius:30px;transition:.4s}
+.orange span{background:#f59e0b}.purple span{background:#a855f7}
+.planner{margin:28px;padding:28px}
+.meal{display:grid;grid-template-columns:170px 1fr;gap:14px;margin:18px 0;align-items:center}
+select{background:#15253d;color:#fff;border:none;border-radius:14px;padding:14px}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.mini{padding:18px;text-align:center}
+.primary{width:100%;margin-top:24px}

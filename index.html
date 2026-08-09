@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Mission90</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="intro" class="intro">
+<div class="glass hero">
+<div class="badge">MISSION90</div>
+<h1>Welcome to your Fitness Journey</h1>
+<p>One decision. One day. One meal at a time.</p>
+<button onclick="start()">START MY JOURNEY →</button>
+</div>
+</div>
+
+<div class="aurora"></div>
+
+<div id="app" class="hidden">
+
+<header>
+<div>
+<h1>Good Morning 👋</h1>
+<p>Day 1 · Sunday</p>
+</div>
+
+<div class="goal">
+<h3>Goal</h3>
+<b>90 KG</b>
+</div>
+</header>
+
+<section class="heroGrid">
+
+<div class="glass card weight">
+<h3>Current Weight</h3>
+<h1>106 kg</h1>
+<div class="progress"><span style="width:0%" id="weightBar"></span></div>
+<p>16 kg Remaining</p>
+</div>
+
+<div class="glass card stat orange">
+<h3>Calories</h3>
+<h1 id="cal">0</h1>
+<p>/1800 kcal</p>
+<div class="progress orange"><span id="calFill"></span></div>
+</div>
+
+<div class="glass card stat green">
+<h3>Protein</h3>
+<h1 id="pro">0g</h1>
+<p>/115 g</p>
+<div class="progress green"><span id="proFill"></span></div>
+</div>
+
+<div class="glass card stat purple">
+<h3>Daily Score</h3>
+<h1 id="score">0%</h1>
+<div class="progress purple"><span id="scoreFill"></span></div>
+</div>
+
+</section>
+
+<section class="glass planner">
+
+<div class="title">
+<h2>Today's Meal Planner</h2>
+<p>Select meals. Dashboard updates instantly.</p>
+</div>
+
+<div class="meal"><label>🥪 Breakfast</label>
+<select class="mealSelect">
+<option value="0|0">Choose Breakfast</option>
+<option value="420|30">Paneer Sandwich</option>
+<option value="390|26">Poha + Paneer</option>
+<option value="450|28">Besan Chilla + Curd</option>
+</select></div>
+
+<div class="meal"><label>🍛 Lunch</label>
+<select class="mealSelect">
+<option value="0|0">Choose Lunch</option>
+<option value="560|22">Dal + Roti + Sabzi</option>
+<option value="610|24">Dal Rice + Salad</option>
+</select></div>
+
+<div class="meal"><label>🥤 Evening</label>
+<select class="mealSelect">
+<option value="0|0">Choose Snack</option>
+<option value="140|24">SuperYou Protein</option>
+<option value="120|5">Roasted Makhana</option>
+</select></div>
+
+<div class="meal"><label>🍽 Dinner</label>
+<select class="mealSelect">
+<option value="0|0">Choose Dinner</option>
+<option value="510|42">Paneer Tikka Bowl</option>
+<option value="470|39">Grilled Paneer Salad</option>
+<option value="530|38">Paneer Wrap</option>
+</select></div>
+
+<div class="meal"><label>🍫 Dessert</label>
+<select class="mealSelect">
+<option value="0|0">Choose Dessert</option>
+<option value="180|18">Chocolate Yogurt Bowl</option>
+<option value="160|16">Protein Mango Bowl</option>
+</select></div>
+
+<div class="summary">
+<div class="glass mini">
+<h4>Calories Left</h4>
+<h2 id="remain">1800</h2>
+</div>
+
+<div class="glass mini">
+<h4>Protein Left</h4>
+<h2 id="need">115g</h2>
+</div>
+
+<div class="glass mini">
+<h4>Recommended Dinner</h4>
+<h2 id="recommend">Paneer Wrap</h2>
+</div>
+</div>
+
+<button class="primary">VIEW TODAY'S RECIPES</button>
+
+</section>
+
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
